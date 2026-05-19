@@ -1,18 +1,23 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="AETHER - Premium Tech & Minimalist Workspace Gear. Elevate your everyday workspace with our curated selection.">
-  <meta name="breachme-verify" content="breachme-verify=c4927b55d2ce262c38bf8d8eadb22a26" />
+  <meta name="description"
+    content="AETHER - Premium Tech & Minimalist Workspace Gear. Elevate your everyday workspace with our curated selection.">
+  <meta name="breachme-verify" content="breachme-verify=005016945b09e1d0eb4362f86310c210" />
   <title>AETHER | Premium Tech & Workspace Gear</title>
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
   <!-- Stylesheet -->
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
   <!-- Premium Ambient Glow -->
@@ -25,7 +30,7 @@
       <a href="#" class="logo">
         <span class="logo-accent">A</span>ETHER
       </a>
-      
+
       <nav class="nav-links">
         <a href="#shop" class="nav-link active">Shop</a>
         <a href="#features" class="nav-link">Features</a>
@@ -35,13 +40,22 @@
       <div class="header-actions">
         <!-- Search trigger (desktop search bar is always visible, but this toggle is for responsiveness if needed) -->
         <div class="search-box">
-          <svg class="icon search-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          <svg class="icon search-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
           <input type="text" id="search-input" placeholder="Search premium gear...">
         </div>
-        
+
         <!-- Cart button with dynamic badge -->
         <button class="cart-btn" id="cart-toggle" aria-label="Open Shopping Cart">
-          <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+          <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
           <span class="cart-badge" id="cart-badge">0</span>
         </button>
       </div>
@@ -54,7 +68,8 @@
       <div class="hero-content">
         <span class="hero-tag">AETHER LABS // VOLUME 01</span>
         <h1 class="hero-title">Elevate Your Everyday <span class="gradient-text">Workspace</span></h1>
-        <p class="hero-subtitle">Meticulously engineered products designed for premium performance, ultimate tactile experience, and sleek minimalist aesthetics.</p>
+        <p class="hero-subtitle">Meticulously engineered products designed for premium performance, ultimate tactile
+          experience, and sleek minimalist aesthetics.</p>
         <div class="hero-actions">
           <a href="#shop" class="btn btn-primary">Explore Products</a>
           <a href="#features" class="btn btn-secondary">Learn Design Philosophy</a>
@@ -63,7 +78,8 @@
       <div class="hero-visual">
         <div class="hero-card-glow"></div>
         <div class="hero-showcase-card">
-          <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=800&q=80" alt="Soundscape Pro Headline" class="hero-img" id="hero-showcase-image">
+          <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=800&q=80"
+            alt="Soundscape Pro Headline" class="hero-img" id="hero-showcase-image">
           <div class="hero-card-info">
             <span class="category-badge">Featured Product</span>
             <h3>Aether Soundscape Pro</h3>
@@ -77,7 +93,7 @@
   <!-- Shop Section -->
   <main class="shop-section" id="shop">
     <div class="container">
-      
+
       <!-- Filter and Control Bar -->
       <div class="shop-controls">
         <div class="categories-filter" id="categories-container">
@@ -86,7 +102,7 @@
           <button class="filter-btn" data-category="workspace">Workspace</button>
           <button class="filter-btn" data-category="wearables">Wearables</button>
         </div>
-        
+
         <div class="sort-container">
           <label for="sort-select">Sort by:</label>
           <select id="sort-select" class="sort-select">
@@ -115,29 +131,45 @@
       <div class="section-header">
         <span class="section-tag">OUR STANDARDS</span>
         <h2 class="section-title">Designed with Pure Intent</h2>
-        <p class="section-subtitle">We build premium gear that matches form, high engineering standard, and high-fidelity experience.</p>
+        <p class="section-subtitle">We build premium gear that matches form, high engineering standard, and
+          high-fidelity experience.</p>
       </div>
 
       <div class="features-grid">
         <div class="feature-card">
           <div class="feature-icon">
-            <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"></path><path d="M2 17l10 5 10-5"></path><path d="M2 12l10 5 10-5"></path></svg>
+            <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2">
+              <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+              <path d="M2 17l10 5 10-5"></path>
+              <path d="M2 12l10 5 10-5"></path>
+            </svg>
           </div>
           <h3>Premium Materials</h3>
-          <p>Anodized aerospace aluminum, CNC-milled framing, PVD coated medical titanium, and natural tactile components.</p>
+          <p>Anodized aerospace aluminum, CNC-milled framing, PVD coated medical titanium, and natural tactile
+            components.</p>
         </div>
 
         <div class="feature-card">
           <div class="feature-icon">
-            <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="9" y1="3" x2="9" y2="21"></line></svg>
+            <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2">
+              <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+              <line x1="9" y1="3" x2="9" y2="21"></line>
+            </svg>
           </div>
           <h3>Minimalist Form</h3>
-          <p>Beautiful symmetry, carefully calibrated weights, custom LED accents, and space-saving ergonomic profiles.</p>
+          <p>Beautiful symmetry, carefully calibrated weights, custom LED accents, and space-saving ergonomic profiles.
+          </p>
         </div>
 
         <div class="feature-card">
           <div class="feature-icon">
-            <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+            <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2">
+              <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+              <polyline points="22 4 12 14.01 9 11.01"></polyline>
+            </svg>
           </div>
           <h3>Intelligent Control</h3>
           <p>Multi-device wireless syncing, intuitive physical controller dials, and customizable RGB profiles.</p>
@@ -151,7 +183,8 @@
     <div class="container footer-container">
       <div class="footer-brand">
         <a href="#" class="logo"><span class="logo-accent">A</span>ETHER</a>
-        <p class="footer-desc">Premium tech and minimalist workspace products engineered for high performance and sleek modern aesthetics.</p>
+        <p class="footer-desc">Premium tech and minimalist workspace products engineered for high performance and sleek
+          modern aesthetics.</p>
       </div>
       <div class="footer-links">
         <div class="footer-col">
@@ -191,14 +224,23 @@
     <div class="drawer-header">
       <h2>Your Cart (<span id="cart-count">0</span>)</h2>
       <button class="close-btn" id="cart-close" aria-label="Close Cart">
-        <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+          stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
       </button>
     </div>
-    
+
     <div class="drawer-content">
       <!-- Empty Cart Message -->
       <div class="empty-cart-message" id="empty-cart-message">
-        <svg class="icon empty-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+        <svg class="icon empty-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="1.5">
+          <circle cx="9" cy="21" r="1"></circle>
+          <circle cx="20" cy="21" r="1"></circle>
+          <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+        </svg>
         <p>Your bag is empty.</p>
         <a href="#shop" class="btn btn-secondary btn-sm" id="shop-now-btn">Shop New Releases</a>
       </div>
@@ -226,7 +268,11 @@
   <div class="modal-overlay" id="product-modal">
     <div class="modal-container">
       <button class="modal-close" id="product-modal-close" aria-label="Close details">
-        <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+          stroke-width="2">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
       </button>
       <div class="modal-grid" id="modal-product-detail">
         <!-- Loaded dynamically -->
@@ -238,9 +284,13 @@
   <div class="modal-overlay" id="checkout-modal">
     <div class="modal-container checkout-container">
       <button class="modal-close" id="checkout-modal-close" aria-label="Close checkout">
-        <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+          stroke-width="2">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
       </button>
-      
+
       <!-- Checkout Stepper -->
       <div class="checkout-stepper">
         <div class="step-indicator active" id="step-ind-1">
@@ -299,7 +349,11 @@
           <div class="form-group">
             <label for="payment-card">Card Number *</label>
             <div class="input-icon-wrapper">
-              <svg class="icon input-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"></rect><line x1="1" y1="10" x2="23" y2="10"></line></svg>
+              <svg class="icon input-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2">
+                <rect x="1" y="4" width="22" height="16" rx="2" ry="2"></rect>
+                <line x1="1" y1="10" x2="23" y2="10"></line>
+              </svg>
               <input type="text" id="payment-card" placeholder="4111 2222 3333 4444" required>
             </div>
           </div>
@@ -313,7 +367,7 @@
               <input type="password" id="payment-cvv" placeholder="•••" maxlength="4" required>
             </div>
           </div>
-          
+
           <!-- Order Summary in Checkout -->
           <div class="checkout-summary-mini">
             <h4>Order Total: <span id="checkout-total-price" class="text-accent">$0.00</span></h4>
@@ -332,11 +386,14 @@
         <div class="checkout-step-content success-content text-center" id="checkout-step-3">
           <div class="success-icon-container">
             <div class="success-icon-glow"></div>
-            <svg class="icon success-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <svg class="icon success-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2.5">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
           </div>
           <h2>Order Confirmed!</h2>
           <p class="success-desc">Thank you for your order. We are preparing your high-fidelity package.</p>
-          
+
           <div class="order-receipt-box">
             <div class="receipt-row">
               <span class="receipt-label">Order Number:</span>
@@ -364,4 +421,5 @@
   <!-- App Logic Javascript -->
   <script src="app.js"></script>
 </body>
+
 </html>
